@@ -1,0 +1,4 @@
+{
+  "ollama_host": "https://ollama.com",
+  "ollama_model": "gemma4:31b-cloud"
+}
